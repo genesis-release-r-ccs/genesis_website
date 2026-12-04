@@ -1,7 +1,7 @@
 ---
 title: "GENESIS Release Notes"
 excerpt: "Release notes of different GENESIS versions."
-last_modified_at: 2025-05-20T11:59:26+09:00
+last_modified_at: 2026-12-04T11:59:26+09:00
 layout: single
 toc: false
 sidebar:
@@ -15,6 +15,7 @@ or earlier is distributed under [the GNU General Public License version
 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).  
 
 - **[Version 2.2](/releases/genesis_version_2.2/)**
+    - Version 2.2.1 (Dec. 03, 2026)
     - Version 2.2.0 (Oct. 21, 2026)
 - **[Version 2.1](/releases/genesis_version_2.1/)**
     - Version 2.1.6 (Nov. 07, 2025)

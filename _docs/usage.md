@@ -9,7 +9,7 @@ sidebar:
   nav: sidebar-basic
 ---
 
-- [GENESIS User Guide](/assets/fundamental/GENESIS_UserGuide_v2.2.0.pdf)
+- [GENESIS User Guide](/assets/fundamental/GENESIS_UserGuide_v2.2.1.pdf)
 
 In the GENESIS program package, not only MD simulators but also various
 trajectory analysis tools are available. The users execute those
